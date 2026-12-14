@@ -16,8 +16,6 @@
     "client.GameRendererNightVisionMixin",
     "client.GameRendererThermalARMixin",
     "client.GunAnimationStateContextMixin",
-    "client.GunHudOverlayAccessor",
-    "client.GunHudOverlayMixin",
     "client.HandRendererMixin",
     "client.ItemInHandRendererMixin",
     "client.LightTextureAccessor",
